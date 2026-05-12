@@ -1,0 +1,184 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: large;
+}
+
+.container{
+    width: 1170px;
+    margin: 0px auto;
+    /* padding: 8px 16px; */
+    box-sizing: border-box; 
+    
+    /* border: 2px solid black; */
+    
+}
+
+/* -----------EXTRA ------------- */
+
+h1{
+    font-size: 36px;
+    
+}
+h1,h2,h3,h4,h5,h6{
+    letter-spacing: 5px;
+}
+p{
+
+    font-size: large;
+    word-spacing: 3px;
+    text-align: left;
+}
+.clearfix{
+    clear: both;
+}
+.about , .menu , .contact , .footer{
+    padding: 64px 0px;
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* header section */
+header {
+     position: sticky;
+    left: 0px;
+    top: 0px;
+    background-color: white;
+    z-index: 1;
+}
+.headercontent{
+    width:100%;
+    /* margin: 0px 0px; */
+    /* padding: 8px 16px; */
+    box-sizing: border-box; 
+    
+    /* border: 2px solid black; */
+    
+}
+header a{
+    letter-spacing: 4px;
+}
+
+.leftHeader{
+    width: 50%;
+    padding: 8px 16px;
+    float: left;
+}
+.rightHeader{
+    padding: 8px 16px;
+    width: 50%;
+    float: right;
+}
+
+ header .rightHeader ul li{
+    margin: 0px;
+    padding: 8px 16px;
+    list-style-type:none;
+    float: right;
+}
+
+/* hero section  */
+
+.hero{
+    background-image: url(https://www.w3schools.com/w3images/hamburger.jpg);
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    width: 100%;
+    height: 620px;
+    position: relative;
+}
+h1,h2,h3,h4,h5,h6{
+    font-weight: 400;
+}
+.lecatering{
+    position: absolute;
+    margin: 12px 24px;
+    padding: 10px 0px;
+    left: 0px;
+    bottom: 0px;
+    opacity: 0.6;
+    /* letter-spacing: 5px; */
+}
+
+
+/* About section */
+.about .aboutImg{
+    width: 50%;
+    padding: 12px 24px;
+    float: left;
+    opacity: 0.7;
+    
+}
+.about .aboutcontent{
+    text-align: center;
+    width: 50%;
+  padding: 12px 24px;
+  float: left;  
+}
+h1,h2,h4{
+    padding: 10px 0px;
+}
+#pgreyclr{
+    color: rgb(107, 105, 105);
+}
+p{
+    margin: 15px 0px;
+}
+.about .aboutcontent p{
+    padding: 18px 0px;
+}
+
+
+/* Menu section  */
+
+.menu .menuitems h1{
+    text-align: center;
+}
+.menuitems{
+    width: 50%;
+    float: left;
+}
+.menuimg{
+    width: 50%;
+    float: left;
+    opacity: 0.7;
+}
+
+
+/* Contact section */
+
+input{
+    margin: 15px 0px;
+    width: 100%;
+    padding: 16px 8px;
+    border-style: none;
+    border-bottom: 1px solid grey;
+
+}
+button{
+     margin: 15px 0px;
+     padding: 16px 16px;
+     border-style: none;
+     cursor: pointer;
+}
+button:hover{
+    background-color: darkgray;
+}
+
+/* footer section */
+.footer{
+    background-color: rgb(228 228 228);
+}
+.footer p{
+    text-align: center;
+}
+.footer a{
+    text-decoration: underline;
+}

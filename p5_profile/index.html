@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Admin_dashboard</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    </head>
+    <body>
+        <!-- -------------         header     ---------------------- -->
+        <header>
+            <div class="row">
+                <div class="col-12">
+                    <p>Logo</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- -------------         dashboard sidebar     ---------------------- -->
+        <div class="dashboard">
+            <aside class="sidebar">
+                <div class="row">
+                    <div class="col-3">
+                        <div class="profileimg">
+                            <p>
+                                <img src="assets/img/profile_img.png" alt>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-9">
+                        <div class="welcomemsg">
+                            <p>Welcome,<b>Mike</b></p>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                            <a href="#"><i class="fa-solid fa-user"></i></a>
+                            <a href="#"><i class="fa-solid fa-gear"></i></a>
+                        </div>
+
+                    </div>
+                    <hr>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="menu">
+                            <h2>Dashboard</h2>
+
+                            <ul>
+                                <li class="bluebg">
+                                    <i class="fa-solid fa-users"></i>
+                                    <a href="#">Overview</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-eye"></i>
+                                    <a href="#">Views</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-users"></i>
+                                    <a href="#">Traffic</a>
+                                </li>
+                                <li>
+                                    <i class="fa fa-bullseye fa-fw"></i>
+                                    <a href="#">Geo</a>
+                                </li>
+
+                                <li>
+                                    <i class="fa fa-diamond fa-fw"></i>
+                                    <a href="#">Orders</a>
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-bell"></i>
+                                    <a href="#">News</a>
+                                </li>
+                                <li>
+                                    <i class="fa fa-bank fa-fw"></i>
+                                    <a href="#">General</a>
+                                </li>
+                                <li>
+                                    <i class="fa fa-history fa-fw"></i>
+                                    <a href="#">History</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-gear"></i>
+                                    <a href="#">Settings</a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </aside>
+            <!-- -----------  dashboard  main part right side     -------------- -->
+
+            <main class="main">
+                <!-- -----------------    My Dashboard section       ---------- -->
+                
+                <section class="my-dashboard">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="title">
+                                    <h3>
+                                        <i class="fa fa-dashboard"></i>
+                                        My Dashboard
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3">
+                                <div class="red-color">
+                                    <i class="fa fa-comment w3-xxxlarge"></i>
+                                    <span>52</span>
+                                    <p>Messages</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="blue-color">
+                                    <i class="fa-solid fa-eye w3-xxxlarge"></i>
+                                    <span>99</span>
+                                    <p>Views</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="green-color">
+                                    <i class="fa fa-share-alt w3-xxxlarge"></i>
+                                    <span>23</span>
+                                    <p>Shares</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="orange-color">
+                                    <i class="fa-solid fa-users"></i>
+                                    <span>50</span>
+                                    <p>Users</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                
+                <!-- -----------------        region-   feed section         ----------- -->
+                
+                <section class="region-feed">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="region">
+                                    <h3>Region</h3>
+                                    <img src="assets/img/map.jpg" alt
+                                        width="100%">
+                                </div>
+                            </div>
+                            <div class="col-8">
+                                <div class="feed">
+                                    <h3>Feed</h3>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-user w3-text-blue w3-large"
+                                                style="color: blue;"></i>
+                                        </div>
+                                        <div class="col-8">
+                                            <p>New record, over 90 views.</p>
+                                        </div>
+                                        <div class="col-2">
+                                            <span>10 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-bell w3-text-red w3-large"
+                                                style="color: red;"></i>
+
+                                        </div>
+                                        <div class="col-8">
+                                            <p>Database error.</p>
+
+                                        </div>
+                                        <div class="col-2">
+                                            <span>15 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-users w3-text-yellow w3-large"
+                                                style="color:rgb(188, 188, 79);"></i>
+
+                                        </div>
+                                        <div class="col-8">
+                                            <p>New record, over 40 users.</p>
+
+                                        </div>
+                                        <div class="col-2">
+                                            <span>17 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-comment w3-text-red w3-large"
+                                                style="color: red;"></i>
+
+                                        </div>
+                                        <div class="col-8">
+                                            <p>New comments.</p>
+
+                                        </div>
+                                        <div class="col-2">
+                                            <span>25 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-bookmark w3-text-blue w3-large"
+                                                style="color: blue;"></i>
+
+                                        </div>
+                                        <div class="col-8">
+                                            <p>Check transactions.</p>
+
+                                        </div>
+                                        <div class="col-2">
+                                            <span>28 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-laptop w3-text-red w3-large"
+                                                style="color: red;"></i>
+
+                                        </div>
+                                        <div class="col-8">
+                                            <p>CPU overload.</p>
+
+                                        </div>
+                                        <div class="col-2">
+                                            <span>35 mins</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <i
+                                                class="fa fa-share-alt w3-text-green w3-large"
+                                                style="color: green;"></i>
+                                        </div>
+                                        <div class="col-8">
+                                            <p>New shares.</p>
+                                        </div>
+                                        <div class="col-2">
+                                            <span>39 mins</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ----------   general states     ----------  -->
+                
+                <section class="general-states">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12">
+                                <h3>
+                                    General states
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <p>New Visitors</p>
+
+                                <div class="both-color">
+                                    <div class="per25">
+                                        <p>+25%</p>
+                                    </div>
+
+                                    <div class="clrgrey w-75"></div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <p>New Users</p>
+
+                                <div class="both-color">
+                                    <div class="per50">
+                                        <p>+50%</p>
+                                    </div>
+
+                                    <div class="clrgrey w-50"></div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <p>Bounce Rate</p>
+
+                                <div class="both-color">
+                                    <div class="per75">
+                                        <p>+75%</p>
+                                    </div>
+
+                                    <div class="clrgrey w-25"></div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- --------------         Country     ------------------ -->
+
+                <section class="country">
+                    <div class="container">
+                        
+                        <div class="col-12">
+                            <h3>Country</h3>
+                        </div>
+                            
+                        <div class="col-12">
+                             <div class="row">   
+                                <div class="col-8">
+                                    <p>United states</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>65%</p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <p>UK</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>15.7%</p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <p>Russia</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>5.6%</p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <p>spain</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>2.1%</p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <p>India</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>1.9%</p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <p>France</p>
+                                </div>
+                                <div class="col-4">
+                                    <p>1.5%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="countrybtn">
+                                <button>
+                                    <p>More Countries <b><i class="fa fa-arrow-right"></i></b></p>
+                                </button>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </section>
+
+                <!-- --------------------------     recent users           ----------------- -->
+                
+                <section class="recent-users">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12">
+                                <h3>Recent Users</h3>
+                            </div>
+                        </div>
+
+                        
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="users-box">
+                                        <div class="row">
+                                            <div class="col-1">
+                                                <img src="assets/img/profile_img.png" alt=""> 
+                                            </div>
+                                            <div class="col-11">
+                                                <p><big>Mike</big></p>
+                                            </div>
+                                        </div>
+
+                                         <div class="row">
+                                            <div class="col-1">
+                                                <img src="assets/img/jill.png" alt=""> 
+                                            </div>
+                                            <div class="col-11">
+                                                <p><big>Jill</big></p>
+                                            </div>
+                                        </div>
+
+                                         <div class="row">
+                                            <div class="col-1">
+                                                <img src="assets/img/jane.png" alt=""> 
+                                            </div>
+                                            <div class="col-11">
+                                                <p><big>Jane</big></p>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                       
+                </section>
+                
+                <!-- ----------------------------    Resent Comments         ------------------ -->
+                
+                <section class="recent-comments">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12">
+                                <h3>Recent Comments</h3>
+                            </div>
+                        </div>
+
+                        
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="comments-box">
+                                        <div class="row">
+                                            <div class="col-2">
+                                                <img src="assets/img/john.png" alt=""> 
+                                            </div>
+                                            <div class="col-10">
+                                                <p>     <big>john</big>
+                                                        <span style="color: grey;">Sep 29, 2014, 9:12 PM</span>
+                                                        <br><br>
+                                                        Keep up the GREAT work! I am cheering for you!! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                         <div class="row">
+                                            <div class="col-2">
+                                                <img src="assets/img/bo.png" alt=""> 
+                                            </div>
+                                            <div class="col-10">
+                                                <p><big>Bo</big>
+                                                    <span style="color: gray;">Sep 28, 2014, 10:15 PM</span>
+                                                    <br><br>
+                                                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                                                </p>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                       
+                </section>
+
+                <!-- ------------   demographic system Target           ------------------- -->
+                <section class="demo-sys-target">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="demographic">
+                                    <ul>
+                                        <li>
+                                            <p>Demographic</p>
+                                        </li>
+                                        <hr style="background-color: green;">
+                                        <li>
+                                            <p>Language</p>
+                                        </li>
+                                        <li>
+                                            <p>Country</p>
+                                        </li>
+                                        <li>
+                                            <p>City</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="system">
+                                    <ul>
+                                        <li>
+                                            <p>
+                                                
+                                                System</p>
+                                        </li>
+                                        <hr style="background-color: red;">
+                                        <li>
+                                            <p>Browser</p>
+                                        </li>
+                                        <li>
+                                            <p>OS</p>
+                                        </li>
+                                        <li>
+                                            <p>More</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="target">
+                                    <ul>
+                                        <li>
+                                            <p>Target</p>
+                                        </li>
+                                        <hr style="background-color: orange;">
+                                        <li>
+                                            <p>Users</p>
+                                        </li>
+                                        <li>
+                                            <p>Active</p>
+                                        </li>
+                                        <li>
+                                            <p>Geo</p>
+                                        </li>
+                                        <li>
+                                            <p>Intrests</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="footer">
+                    <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="para">
+                            <p>FOOTER</p>
+                            <p>Powered by <a href="#">w3.css</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                </section>
+            </main>
+        </div>
+        <!-- -------------     footer         ---------------------- -->
+
+        <footer>
+            
+
+        </footer>
+    </body>
+</html>

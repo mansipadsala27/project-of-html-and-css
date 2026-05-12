@@ -1,0 +1,450 @@
+
+*{
+    margin: 0px 0px;
+    padding: 0px 0px;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    list-style-type: none;
+}
+.container{
+    width: 1250px;
+    margin: 0px auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.col-1{
+    width: 8.33%; 
+
+}
+.col-2{
+    width: 16.66%;
+
+}
+.col-3{
+    width: 25%;
+
+}
+.col-4{
+    width: 33.33%;
+
+}
+.col-5{
+    width: 41.66%;
+
+}
+.col-6{
+    width: 50%;
+
+}
+.col-7{
+    width: 58.33%;
+
+}
+.col-8{
+    width: 66.66%;
+
+}
+.col-9{
+    width: 75%;
+
+}
+.col-10{
+    width: 83.33%;
+
+}
+.col-11{
+    width: 91.66%;
+
+}
+.col-12{
+    width: 100%;
+
+}
+.col-1,.col-2.col-3,.col-4,.col-5,.col-6,.col-7,.col-8,.col-9,.col-10,.col-11,.col-12{
+    padding: 0px;
+}
+
+.align-center{
+    text-align: center;
+}
+hr{
+    margin: 15px 0px;
+    border: 0.4px solid rgb(244, 240, 240);
+}
+.card{
+      padding: 8px 16px;
+     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 15px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+/* =================      header  ============================= */
+header{
+    position: sticky;
+    left: 0px;
+    top: 0px;
+}
+header ul{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.backcolor{
+    background-color: red;
+}
+/* ============  left- logo  ============ */
+.left-logo{
+    
+     background-color: #3a4b53 ;
+    color: white;
+}
+header .left-logo ul li{
+list-style-type: none;
+display: flex;
+}
+.left-logo i{
+    margin: 0px 8px;
+}
+
+header  .left-logo a{
+    color: white;
+    display: inline-block;;
+    text-decoration: none;
+    padding: 15px 16px;
+}
+
+/* hover */
+header  .left-logo a:hover{
+    background-color: rgb(189, 189, 189);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    transition: 0.3s;
+    /* border-radius: 5px; */
+}
+
+
+
+/* ===========    top-icons   =================== */
+
+header .top-icon ul li{
+list-style-type: none;
+}
+header .top-icon a{
+    color: white;
+    display: inline-block;;
+    text-decoration: none;
+    padding: 15px 16px;
+}
+
+header .top-icon{
+    box-sizing: border-box;
+    background-color: #4d636f;
+    color: white;
+}
+header  .top-icon a:hover{
+   background-color: white;
+    color: rgb(11, 11, 11);
+    cursor: pointer;
+    transition: 0.3s; 
+}
+/* .top-icon span{
+    background-color:darkgreen;
+    color: white;
+     border-radius: 50%;
+     padding:  2px 5px;
+     font-size: 10px;
+     /* display: inline-block; */
+     /* float: right; */
+/* } */ */
+
+/* ============    right -icon   ================= */
+
+header .right-icon ul{
+list-style-type: none;
+}
+
+header  .right-icon a{
+    color: white;
+    display: block;
+    padding: 13.2px 23px;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+header .right-icon{
+    text-align: end;    
+    background-color: #4d636f;
+    /* color: white; */
+}
+
+header .right-icon img{
+    width: 20px;
+    height: 18px;
+    border-radius: 50px;
+}   
+.right-icon a:hover{
+    background-color: rgb(189, 189, 189);
+    color: rgb(11, 11, 11);
+    cursor: pointer;
+    transition: 0.3s; 
+}
+/* ==============================     main  ================= */
+/* ====================      My profile        ============================================= */
+.myprofile{
+    padding: 10px 16px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+}
+.myprofile h4{
+    padding: 10px 0px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 20px;
+    
+}
+.myprofile p{    
+    margin: 15px 0px;
+}
+
+.myprofile img{
+    
+    width: 106px;
+    height: 106px;
+    vertical-align: middle;
+    border-radius: 500px;
+}
+.myprofile i{
+    margin-right: 16px;
+    color: grey;
+}
+/* ================  group-event-photos ============= */
+.group-event-photos{
+    margin: 10px 10px;
+}
+.group-event-photos button{
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: #7a98a9;
+    color: white;
+    border: none;
+    text-align: left;
+}
+.group-event-photos i{
+    margin-right: 10px;
+}
+.group-event-photos button:hover{
+    background-color: rgb(189, 189, 189);
+    color:black;
+    cursor: pointer;
+    transition: 0.5s; 
+}
+
+/* ========================     middle-part 1     ========================== */
+.middle-part1{
+      padding: 10px 12px;
+     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.middle-part1 h6{
+    padding: 10px 0px;
+    font-weight: 400;
+    font-size: 15px; 
+    opacity: 0.6;
+}
+.middle-part1 input{
+    width: 100%;
+    margin: 15px 0px;
+    padding: 8px 16px;
+    font-size: 15px;
+}
+.middle-part1 button{
+    padding:8px 16px;
+    background-color: #4d636f;
+    color: white;
+    border: none;
+}
+.middle-part1 button:hover{
+    background-color: rgb(189, 189, 189);
+    color: rgb(11, 11, 11);
+    cursor: pointer;
+       transition: 0.3s; 
+}
+
+/* =============================        middle-part-2   john due  ================== */
+h1,h2,h3,h4,h5,h6{
+    margin: 10px 0px;
+    font-size: 20px;
+}
+.card{
+      padding: 10px 16px;
+     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.card .profile-img img{
+     width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    margin-left: 15px;
+}
+.card span{
+    opacity: 0.6;
+    text-align: end;
+    margin: 10px 0px;
+    display: inline-block;
+}
+.card h4{
+    font-weight: 400;
+    text-align: start;
+}
+.card p{
+    margin: 15px 0px;
+}
+.two-imgs img{
+    width: 100%;
+    
+}
+.card button{
+    padding: 10px 10px;
+    background-color: #4d636f;
+    color: white;
+    border: none;
+    margin: 10px 0px;
+}
+
+
+/* ===============================       upcoming -events    ========================================== */
+.upcoming-events{
+      padding: 10px 12px;
+     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.upcoming-events p{
+        margin: 15px 0px;
+        text-align: center;
+}
+.upcoming-events button{
+    padding: 8px 16px;
+    background-color: #dfe5e8 ;
+    color: black;
+    width: 100%;
+    border: none;
+}
+.upcoming-events button:hover{
+    background-color: rgb(189, 189, 189);
+    color: rgb(11, 11, 11);
+    cursor: pointer;
+       transition: 0.3s; 
+}
+
+/* ===========  friend -request   ============ */
+.friend-request{
+      padding: 10px 12px;
+     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.friend-request p{
+    margin: 15px 0px;
+    text-align: center;
+}
+.frnd-req-b1 button{
+    text-align: center;
+    width: 50%;
+    background-color: green;
+    color: white;
+    padding: 8px 16px;
+    margin: 8px 0px;
+    float: left;
+    opacity: 0.3;
+    border: none;
+}
+.frnd-req-b2 button{
+    border: none;
+    opacity: 0.3;
+    text-align: center;
+    width: 50%;
+    background-color: red;
+    color: white;
+    padding: 8px 16px;
+    margin: 8px 0px;
+    float: right;
+}
+
+.clearfix{
+    clear: both;
+}
+
+/* ====================        ADS         ================ */
+.ads{
+        text-align: center;
+        padding: 30px 12px;
+         box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+        margin: 10px 10px;
+        box-sizing: border-box;
+        border-radius: 5px;
+}
+.bug{
+    text-align: center;
+        padding: 38px 12px;
+         box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+        margin: 10px 10px;
+        box-sizing: border-box;
+        border-radius: 5px;
+        font-size: 30px; 
+}
+.interest{
+     padding: 10px 16px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+.interest h4{
+    font-size: 15px;
+    font-weight: 300;
+}
+.interest p{
+    margin: 5px 0px;
+    text-align: center;
+    padding: 0px 4px;
+    display: inline-block;
+    font-size: 13px;
+}
+
+/* ==================           Footer          =================== */
+
+.footer1{
+    background-color: #435761;
+    color: white;
+    padding: 26px;
+}
+.footer2{
+    background-color:  #303e45;
+    color: white;
+    padding: 15px;
+}
+.footer2 a{
+    color: white;
+}
+
+
+
+
+
+
+
+
+

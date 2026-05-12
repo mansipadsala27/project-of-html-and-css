@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+.container{
+    width: 98%;
+    margin: 0px auto;
+
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.col-1{
+    width: 8.33%; 
+
+}
+.col-2{
+    width: 16.66%;
+
+}
+.col-3{
+    width: 25%;
+   
+}
+.col-4{
+    width: 33.33%;
+
+}
+.col-5{
+    width: 41.66%;
+
+}
+.col-6{
+    width: 50%;
+
+}
+.col-7{
+    width: 58.33%;
+
+}
+.col-8{
+    width: 66.66%;
+
+}
+.col-9{
+    width: 75%;
+
+}
+.col-10{
+    width: 83.33%;
+}
+.col-11{
+    width: 91.66%;
+
+}
+.col-12{
+    width: 100%;
+
+}
+.col-1,.col-2,.col-3,.col-4,.col-5,.col-6,.col-7,.col-8,.col-9,.col-10,.col-11,.col-12{
+    padding: 0px 8px;
+}
+
+:root {
+    --blue-color: rgb(13, 103, 205);
+    --white-color: rgb(234, 233, 232);
+}
+h3{
+    padding: 10px 0px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ================ ============ */
+hr{
+    opacity: 0.3;
+    background-color: black;
+    width: 100%;
+    margin: 22px 0px;
+}
+
+/* ================   Header      ==================== */
+
+header{
+    background-color: black;
+    color: #fff;
+    padding: 15px 20px;
+    text-align:end;
+    z-index: 1;
+    position: sticky;
+    left: 0px;
+    top: 0px;
+}
+
+/* =======================     dashboard             ============================= */
+.dashboard{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+/* =======================    sidebar             ============================= */
+.sidebar{
+    width: 23%;
+    background-color:white;
+    padding:  18px 0px;
+    overflow: auto;
+    height: 90vh;
+    position: sticky;
+    left: 0px;
+    top: 50px;
+}
+
+.profileimg img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin: 0px 15px;
+    /* padding:  0px 15px; */
+}
+.welcomemsg{
+    text-align: center;
+    padding:  0px 15px;
+}
+.welcomemsg a{
+    display: inline-block;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+.welcomemsg a:hover{
+    background-color: rgb(164, 162, 162);
+}
+.welcomemsg i{
+    font-size: 13px;
+    color: black;
+}
+
+/* ---------------- */
+.menu h2{
+    padding: 8px 15px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.menu li{
+    list-style-type: none;
+    padding: 8px 15px; 
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+.menu li:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgb(193, 192, 190);
+}
+.menu i{
+    display: inline-block;
+    padding-right: 25px;
+}
+
+/* ----- blue bg overview ---- */
+.bluebg ,.bluebg a,.bluebg i{
+    background-color: var(--blue-color);    
+    color: var(--white-color);
+    transition: 0.3s all;
+}
+
+
+.bluebg:hover , .bluebg:hover a, .bluebg:hover i{
+    color: black;
+    background-color: rgb(193, 192, 190);
+}
+
+/* =======================      main            ============================= */
+.main{
+    width: 77%;
+    background-color: rgb(234, 233, 232);
+}
+
+/* =======================  section my-dashboard     ============================= */
+.my-dashboard{
+    margin: 25px 0px;
+}
+
+.red-color{
+    padding: 15px 10px;
+    width: 100%;
+    background-color: red;
+    color: white;
+    opacity: 0.8;
+}
+.blue-color{
+    padding: 15px 10px;
+    width: 100%;
+    background-color: var(--blue-color);
+    color: white;
+     opacity: 0.8;
+}
+.green-color{
+    padding: 15px 10px;
+    width: 100%;
+    background-color: #009688;
+    color: white;
+     opacity: 0.8;
+}
+.orange-color{
+    padding: 15px 10px;
+    width: 100%;
+    background-color: #ff9800;
+    color: white;
+     opacity: 0.8;
+}
+
+.my-dashboard .col-3 i{
+    font-size: 45px;
+    color: white;
+}
+.my-dashboard .col-3 span{
+    display: inline-block;
+    font-size: 25px;
+    font-weight: 500;
+    padding-left: 100px;
+}
+.my-dashboard .col-3 p{
+    margin: 16px 0px;
+    font-size: 23px;
+    font-size: 14pxx;
+}
+
+/* =======================     Region - feed             ============================= */
+
+.region-feed{
+    margin: 25px 0px;
+}
+
+.region-feed .feed span{
+    display: inline-block;
+}
+.feed i,.feed p,.feed span{
+    padding: 10px 10px ;
+}
+.feed i{
+    font-size: 18px;
+}
+.feed .row:nth-of-type(odd) {
+    background-color: #f9f9f9;
+}
+
+/* =======================    general states section              ============================= */
+.general-states{
+    margin: 25px 0px;
+}
+.general-states p{
+    padding: 10px 0px;
+}
+.both-color{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+.per25{
+   
+    text-align: center;
+    color: white;
+    padding: 0px 0px;
+    width: 25%;
+    background-color: rgb(15, 137, 15);
+    
+}
+.per50{
+    /* align-items: center; */
+    text-align: center;
+    color: white;
+    padding: 0px 0px;
+    width: 50%;
+    background-color: rgb(232, 135, 17);
+   
+}
+.per75{
+    /* align-items: center; */
+    text-align: center;
+    color: white;
+    padding: 0px 0px;
+    width: 75%;
+    background-color: rgb(202, 40, 40);
+    
+}
+.w-25{
+    width: 25%;
+}
+.w-50{
+    width: 50%;
+}
+.w-75{
+    width: 75%;
+}
+.clrgrey{
+    
+    background-color: rgb(179, 171, 171);
+}
+
+/* =======================  country     ============================= */
+.country{
+    margin: 25px 0px;
+}
+.country .row{
+    border: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+}
+.country .row:nth-of-type(odd){
+    background-color: white;
+}
+.country p{
+    padding: 10px 0px;
+}
+.country .row:hover{
+    transition: 0.2s;
+    background-color: rgb(176, 172, 172);
+}
+
+.countrybtn button{
+    margin: 25px 0px;
+    padding: 0px 16px;
+    font-size: 16px;
+    background-color: rgb(86, 85, 85);
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+.countrybtn button:hover{
+    background-color: rgb(176, 174, 174);
+    color: black;
+}
+
+
+/* =======================  Resent Users              ============================= */
+.recent-users{
+    margin: 25px 0px;
+}
+.users-box{
+    box-shadow: 5px 5px 10px grey;
+    background-color: white;
+   
+}
+.recent-users .users-box .row{
+    border-bottom: 1px solid lightgray;
+}
+.users-box img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin: 8px;
+}
+.users-box p{
+    font-size: 20px;
+    padding: 20px 10px;
+}
+
+
+
+/* =======================      recent comments       ============================= */
+.recent-comments{
+    margin: 25px 0px;
+}
+.comments-box img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 8px;
+}
+.comments-box p{
+    padding: 20px 10px;
+}
+
+
+
+/* =======================      denographic syste target            ============================= */
+.demo-sys-target{
+    background-color: rgb(84, 82, 82);
+    color: white;
+    padding: 50px 10px 30px 10px;
+}
+.demo-sys-target ul li{
+    list-style-type: none;
+}
+.demo-sys-target p{
+    padding: 10px 10px;
+}
+.demo-sys-target hr{
+    height: 6px;
+    margin: 0px 10px;
+    width: 100%;
+    opacity: 1;
+    border: none;
+}
+
+/* =======================       footer section           ============================= */
+.footer{
+    background-color: rgb(231, 228, 228);
+    padding: 20px 0px;
+}
+.footer a{
+    color: black;
+    
+}
+.footer p{
+    padding: 10px 10px;
+}

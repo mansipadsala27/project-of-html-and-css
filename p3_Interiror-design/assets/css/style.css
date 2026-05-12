@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* =====================       Comman CSS      ========================================= */
+
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    width: 90%;
+    margin: 0px auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.col-1{
+    width: 8.33%;
+    padding: 10px;
+
+}
+.col-2{
+    width: 16.66%;
+    padding: 10px;
+
+}
+.col-3{
+    width: 25%;
+    padding: 10px;
+
+}
+.col-4{
+    width: 33.33%;
+    padding: 10px;
+
+}
+.col-5{
+    width: 41.66%;
+    padding: 10px;
+
+}
+.col-6{
+    width: 50%;
+    padding: 10px;
+
+}
+.col-7{
+    width: 58.33%;
+    padding: 10px;
+
+}
+.col-8{
+    width: 66.66%;
+    padding: 10px;
+
+}
+.col-9{
+    width: 75%;
+    padding: 10px;
+
+}
+.col-10{
+    width: 83.33%;
+    padding: 10px;
+
+}
+.col-11{
+    width: 91.66%;
+    padding: 10px;
+
+}
+.col-12{
+    width: 100%;
+    padding: 10px;
+
+}
+
+
+
+.both-part{
+    display: flex;
+    width: 100% ;
+}
+/* ============================     LEFT -ASIDE       ==================================== */
+.left-aside{
+    background-color: #f44336;
+    width: 23%;
+    height: 100vh;
+    overflow: auto;
+    padding: 0px 16px;
+    position: sticky;
+    left: 0px;
+    top: 0px;
+
+}
+.left-aside aside .company-name{
+    color: white;
+   padding: 12px;
+    margin: 64px 0px;
+}
+.left-aside aside .company-name h2{
+    padding: 0px 5px;
+    font-size: 27px;
+    font-weight: 500;
+}
+.left-aside .menu ul li a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.left-aside .menu a:hover{
+    background-color: #e4e4e4;
+    color: black;
+}
+
+.left-aside .menu ul li{
+    list-style-type: none;
+}
+/* ==================       MAIN RIGHT PART        ==================================== */
+/* ====================     Title     ========== */
+.main{
+    width: 77%;
+}
+
+.main .showcase .main-title h1{
+    padding: 10px 0px;
+    font-size: 64px;
+    font-weight: 500;
+}
+/* =======================     Section showcase           ===================================== */
+
+.showcase{
+    padding:0px 10px;
+    margin-top: 65px;
+}
+.showcase .showcase-title{
+    margin: 10px 0px;
+}
+.showcase .showcase-title h2{
+    color: #f44336;
+    font-size: 48px;
+    font-weight: 500;
+}
+hr{
+    background-color: #ca281d;
+    height: 10px;
+    width: 50px;
+    border-radius: 5px;
+    margin: 20px 0px;
+}
+
+/* --------------------- */
+
+/* ---------------------------       Services section    -------------------------- */
+.services{
+    padding:0px 10px;
+    margin-top: 65px;
+}
+.services .services-title{
+    margin: 10px 0px;
+}
+.services .services-title h2{
+    color: #f44336;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+
+p{
+    font-size: 18px;
+    margin: 16px 0px;
+}
+/* =======================      Designers section        ======================================= */
+.Designers{
+    padding:0px 10px;
+    margin-top: 65px;
+}
+.Designers .Designers-title{
+    margin: 10px 0px;
+}
+.Designers .Designers-title h2{
+    color: #f44336;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+
+#greypara{
+    color: rgb(128, 122, 122);
+}
+.grey-box{
+    background-color:#f1f1f1;
+}
+.desiners-content{
+    padding: 2px 16px;
+    
+}
+.desiners-content h3,p {
+    margin: 10px 0px;
+    font-size: 20px;
+}
+
+/* ============================     Packages section             ============================== */
+.packages{
+    padding:0px 10px;
+    margin-top: 65px;
+}
+.packages .packages-title{
+    margin: 10px 0px;
+}
+.packages .packages-title h2{
+    color: #f44336;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+
+/* =====================       Comman PAKAGE detail css        ========================== */
+
+.packages-detail ul li{
+    background-color: rgb(231, 228, 228);
+    color: black;
+    text-align: center;
+    padding:5px 0px;
+    border-bottom: 1px solid grey;
+    list-style-type:none;
+}
+h2{
+    font-size: 30px;
+    font-weight: 300;
+}
+
+/* ========================  BASIC PACKAGES          ========================== */
+
+.packages-detail .package-heading-basic{
+    background-color: rgb(88, 87, 87);
+    color: white;
+}
+ .packages-detail .package-heading-basic p{
+    padding: 20px 0px;
+    text-align: center;
+    font-size:x-large;
+}
+/* =======   basic Buttons      ======= */
+#signupwhite{
+    padding: 12px 24px;
+    background-color: white;
+    color: black;
+    border: none;
+    transition: 0.2s;
+}
+#signupwhite:hover{
+    background-color: #f44336;
+    color: white;
+}
+
+/* =============     PRO PACKAGE       ======================== */
+
+.packages-detail .package-heading-pro{
+    background-color: #f44336;
+    color: white;
+}
+ .packages-detail .package-heading-pro p{
+    padding: 20px 0px;
+    text-align: center;
+    font-size:x-large;
+}
+
+/* ==============         Pro buttons ============== */
+#signuporange{
+    padding: 12px 24px;
+    background-color:  #f44336;
+    color: black;
+    border: none;
+    transition: 0.2s;
+}
+#signuporange:hover{
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+}
+
+/* =====================================        Contact section            =============================== */
+.contact{
+    padding:0px 10px;
+    margin-top: 65px;
+}
+.contact .contact-title{
+    margin: 10px 0px;
+}
+.contact .contact-title h2{
+    color: #f44336;
+    font-size: 48px;
+    font-weight: 500;
+}
+.contact .form-inputs input{
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0px;
+    border: 1px solid lightgray;
+}
+.sendmsg{
+    width: 100%;
+    color: white;
+    background-color:  #f44336;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    margin: 15px 0px 70px 0px;
+}
+.sendmsg:hover{
+    background-color: lightgray;
+    color: black;
+}
+/* ===========================    footer part          ===================== */
+.footer{
+    background-color: #e4e4e4;
+    color: black;
+    text-align: end;
+    padding: 50px;
+}
+.footer a{
+   
+    color: black;
+}

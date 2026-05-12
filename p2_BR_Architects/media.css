@@ -1,0 +1,25 @@
+/*-------------------------------- small --------------------------*/
+@media (max-width:576px){
+    .sm-12{
+        width: 100%;           
+    }
+    /* .nav{
+        display: none;
+    } */
+
+    /* logi ni baju ma bars show mate */
+    /* .logo{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .project{
+        margin: 10px;
+    } */
+
+}
+
+
+
+
+
