@@ -26,10 +26,14 @@ The main goal was to understand layout structure, positioning, and UI design usi
 - Improving UI structure and spacing
 
 ## 📸 Preview
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f856aaee-bd80-455d-9847-520814ca3c89" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d263c0ee-7024-46fe-80ac-34f0832c42ca" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a552d09b-a4f6-4c01-9d89-09e25774f7a0" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e1940b6-fd73-4ade-af72-2ee21777241f" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c4bbeaca-4d67-46bc-89de-88a6bee5ff71" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3cf88d91-2902-492a-a0fb-eecabd95bcf0" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3473e3ad-fb43-473c-95c8-ca2dd09e433e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4c4a53c0-ac61-476b-9a09-f2de645c671c" />
+
+
+
 
 
 ## 🙌 Feedback
